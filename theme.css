@@ -1,0 +1,34 @@
+/**
+ * @name Titlebarless & Hide Quests/Invites
+ * @description Discord Merge Titlebar with personal UI overrides.
+ */
+
+@import url("https://raw.githubusercontent.com/RichardSepsi/Discord-Merge-Titlebar/main/style.css");
+
+/* Header controls */
+[aria-label="Inbox"],
+[aria-label="Invite to Channel"],
+[aria-label="Invite to Voice"] {
+  display: none !important;
+}
+
+/* Direct Messages */
+ul[aria-label="Direct Messages"] li:has(
+  a[href="/store"],
+  a[href="/shop"],
+  a[href="/quest-home"]
+) {
+  display: none !important;
+}
+
+/* Quest promotions */
+[class*="itemCard_"]:has(img[src*="/quests/"]),
+[role="dialog"]:has(img[src*="/quests/"]),
+[class*="modal_"]:has(img[src*="/quests/"]) {
+  display: none !important;
+}
+
+/* Quest badges */
+[aria-label^="Completed a Quest"] {
+  display: none !important;
+}
