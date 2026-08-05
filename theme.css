@@ -22,6 +22,7 @@ ul[aria-label="Direct Messages"] li:has(
 }
 
 /* Quest promotions */
+div[class*="wrapper_"]:has(> div[class*="rewardTileWrapper_"] img[alt="Quest reward"]),
 [class*="itemCard_"]:has(img[src*="/quests/"]),
 [role="dialog"]:has(img[src*="/quests/"]),
 [class*="modal_"]:has(img[src*="/quests/"]) {
